@@ -1,4 +1,4 @@
-👋 Hey, I'm Riddhi.
- I'm a Computer Science student who enjoys turning random ideas into working projects. 
- Most of my time is spent exploring Artificial Intelligence, Blockchain, Web3, and Full-Stack Development with React.
- When I'm not building something new, I'm usually learning a new technology, or convincing myself that "one more feature" won't take all night.<3
+Heyy!, I'm Riddhi.
+I like building cool tech and figuring out why people actually want to use it.
+Right now, I spend most of my time tinkering with AI, Machine Learning, and Full-Stack projects.
+Outside of that, I'm either picking up a new framework from scratch or falling for the classic "one more feature before sleep" trap. <3
